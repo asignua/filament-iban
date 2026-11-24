@@ -1,10 +1,13 @@
 # Filament IBAN
 
 [![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/badges/StandWithUkraine.svg)](https://stand-with-ukraine.pp.ua)
+[![Latest Version on Packagist](https://img.shields.io/packagist/v/asignua/filament-iban.svg?style=flat-square)](https://packagist.org/packages/asignua/filament-iban)
+[![Tests](https://img.shields.io/github/actions/workflow/status/asignua/filament-iban/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/asignua/filament-iban/actions/workflows/tests.yml)
+[![Total Downloads](https://img.shields.io/packagist/dt/asignua/filament-iban.svg?style=flat-square)](https://packagist.org/packages/asignua/filament-iban)
+[![License](https://img.shields.io/packagist/l/asignua/filament-iban.svg?style=flat-square)](https://github.com/asignua/filament-iban/blob/main/LICENSE.md)
+[![Plumb score](https://plumbphp.dev/badges/asignua/filament-iban/composite.svg)](https://plumbphp.dev/asignua/filament-iban)
 
 <img class="filament-hidden" src="https://raw.githubusercontent.com/asignua/filament-iban/v1.1.1/art/cover.jpg" alt="Filament IBAN">
-
-[![Tests](https://img.shields.io/github/actions/workflow/status/asignua/filament-iban/tests.yml?branch=main&label=tests)](https://github.com/asignua/filament-iban/actions/workflows/tests.yml)
 
 An IBAN field for Filament 5 that behaves: the user sees and edits the number in groups of four, the database gets the
 compact form, and the value is validated against the SWIFT IBAN registry (country, length, account structure, mod 97)
@@ -270,6 +273,8 @@ See [CHANGELOG.md](CHANGELOG.md).
 - [Themes](https://filamentphp.com/plugins/asign-themes) — per-user and per-panel colour themes
 
 All plugins: <https://filamentphp.com/plugins?q=asign>
+
+Catalogue of free and commercial plugins: <https://asign.tech/en/plugins>
 
 ## License
 
